@@ -1,6 +1,6 @@
 {
-    "notes":  "رقم النسخة صار يطلع بعنوان النافذة",
-    "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/v1.2.1/GalaxyDownloadSetup.exe",
-    "version":  "1.2.1",
-    "sha256":  "f11454a9951e6f0a0b34818a7cc528ef05884e25a3951780c660b9bc7df41981"
+    "notes":  "دقة لحد 8K، قائمة دقات بكل المواقع، ووضع داكن وفاتح",
+    "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/v1.2.2/GalaxyDownloadSetup.exe",
+    "version":  "1.2.2",
+    "sha256":  "09e0df947dace3f091f4d1782390a3703f479db7aaa59971e0aee3a17f905560"
 }
