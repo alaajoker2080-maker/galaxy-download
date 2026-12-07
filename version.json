@@ -1,6 +1,6 @@
 {
-    "notes":  "تحديث الرابط المنتهي، ترتيب الملفات، قوائم تشغيل يوتيوب، إحصائيات، وإضافة فايرفوكس",
-    "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/v1.3.0/GalaxyDownloadSetup.exe",
-    "version":  "1.3.0",
-    "sha256":  "4ef873c6d869757c84a7b16c8dcd7fbbbfacbf21970ea3a6b955a6c7aa12b5af"
+    "notes":  "تستلم روابط من تطبيق Galaxy Download للأندرويد",
+    "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/v1.3.1/GalaxyDownloadSetup.exe",
+    "version":  "1.3.1",
+    "sha256":  "7815138e1f9bcd7f66f8a101ec291e2dc199189853d61780b45138f0876eaa5f"
 }
