@@ -1,19 +1,19 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2.0",
-    "notes":  "قائمة الدقة تفتح فوراً، ويوتيوب يجهز الدقات وانت تتفرج. وشريط تحت أصغر",
+    "versionCode":  4,
+    "versionName":  "1.2.1",
+    "notes":  "زر الإعدادات صار بالشريط اللي جوه وواضح بكل الصفحات",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.0/GalaxyDownload-arm64-v8a.apk",
-                                   "sha256":  "4f8c7e2c4759740777d5da4699408e2cb95d958d529a17b40e6f8a451d6cf2dd"
+                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.1/GalaxyDownload-arm64-v8a.apk",
+                                   "sha256":  "7a50b111211303e1214a06a40828f2b96c9e5e45097b7b288186ca9535bc29d1"
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.0/GalaxyDownload-armeabi-v7a.apk",
-                                     "sha256":  "0ca08005d3a569b05f6b391030d3074f9660c96bdc242f245401e4bac08a48ea"
+                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.1/GalaxyDownload-armeabi-v7a.apk",
+                                     "sha256":  "edcdda0ff7ecc472c552a40d83a628e4ab4156206cc4cfab0457ff23dcd017aa"
                                  },
                  "x86_64":  {
-                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.0/GalaxyDownload-x86_64.apk",
-                                "sha256":  "a6026a41053471229d5ff3232e9c3f5f99b78a37d9dec441b50cb21cfb04b58f"
+                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.1/GalaxyDownload-x86_64.apk",
+                                "sha256":  "2f1792b489e789f90c3914226f464ca8dbf8b2e6f1eb9401dce8a9d639bf084f"
                             }
              }
 }
