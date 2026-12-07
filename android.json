@@ -1,0 +1,19 @@
+{
+    "versionCode":  1,
+    "versionName":  "1.0.0",
+    "notes":  "أول نسخة: يوتيوب بدون إعلانات ويشتغل بالخلفية، تحميل من يوتيوب وتيك توك وإنستغرام وفيسبوك",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.0.0/GalaxyDownload-arm64-v8a.apk",
+                                   "sha256":  "9fe5ccea20f5000875d10db9979a0d7a60ac457165f73d58bec02d64d3fdcc29"
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.0.0/GalaxyDownload-armeabi-v7a.apk",
+                                     "sha256":  "243b41a52c18d946caec6b68569e589ec72c83f15dda54656bf8ea9bd3fc38fe"
+                                 },
+                 "x86_64":  {
+                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.0.0/GalaxyDownload-x86_64.apk",
+                                "sha256":  "4d6284fa0d0249425ac0cb33cec9280258e39bc73149c4d0680b6d712c596906"
+                            }
+             }
+}
