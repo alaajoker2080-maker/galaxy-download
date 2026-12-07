@@ -1,19 +1,19 @@
 {
-    "versionCode":  1,
-    "versionName":  "1.0.0",
-    "notes":  "أول نسخة: يوتيوب بدون إعلانات ويشتغل بالخلفية، تحميل من يوتيوب وتيك توك وإنستغرام وفيسبوك",
+    "versionCode":  2,
+    "versionName":  "1.1.0",
+    "notes":  "واجهة جديدة: يوتيوب داخل التطبيق، والبقية بالمشاركة أو لصق الرابط. قائمة دقة بالصورة والحجم، وتحميلاتي بالصور، والإشعار يطلع بس وقت التشغيل بالخلفية",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.0.0/GalaxyDownload-arm64-v8a.apk",
-                                   "sha256":  "9fe5ccea20f5000875d10db9979a0d7a60ac457165f73d58bec02d64d3fdcc29"
+                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.1.0/GalaxyDownload-arm64-v8a.apk",
+                                   "sha256":  "e86159c1ab6f7bdf9587c91f6f8e775fecefb320e9579064787f2ac8e8cc8f82"
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.0.0/GalaxyDownload-armeabi-v7a.apk",
-                                     "sha256":  "243b41a52c18d946caec6b68569e589ec72c83f15dda54656bf8ea9bd3fc38fe"
+                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.1.0/GalaxyDownload-armeabi-v7a.apk",
+                                     "sha256":  "9c48edb1b4f98bbbb83ed1f0abd739bc4c588a5aa887fbdbd9c35962ce93627c"
                                  },
                  "x86_64":  {
-                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.0.0/GalaxyDownload-x86_64.apk",
-                                "sha256":  "4d6284fa0d0249425ac0cb33cec9280258e39bc73149c4d0680b6d712c596906"
+                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.1.0/GalaxyDownload-x86_64.apk",
+                                "sha256":  "e54144526977b868d7ce0416119f9e62df40a6a5e923c2a78c7a6a48d9f82ed2"
                             }
              }
 }
