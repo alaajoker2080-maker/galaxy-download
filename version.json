@@ -1,6 +1,6 @@
 {
-    "notes":  "واجهة جديدة احترافية، تشغيل تلقائي ويه الويندوز، وتحديث تلقائي لأدوات الفيديو حتى يبقى يوتيوب شغّال",
-    "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/v1.4.0/GalaxyDownloadSetup.exe",
-    "version":  "1.4.0",
-    "sha256":  "8a047f986cbca7c7e6424d080d683564cbd4ea8f67a3eaa4ffeddf572456ddd3"
+    "notes":  "أضفنا رقم الهاتف والبريد بصفحة «حول البرنامج»",
+    "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/v1.4.1/GalaxyDownloadSetup.exe",
+    "version":  "1.4.1",
+    "sha256":  "457a4e8b2de82c793460a3db4ed16a8cce7a846cec51d0870b6da3c6aa248578"
 }
