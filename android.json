@@ -1,19 +1,19 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.2.1",
-    "notes":  "زر الإعدادات صار بالشريط اللي جوه وواضح بكل الصفحات",
+    "versionCode":  5,
+    "versionName":  "1.3.0",
+    "notes":  "شكل جديد، إشعار من يتوفر تحديث، نافذة الدقة أسرع، أزرار المتجر والتواصل، وزر تقرير المشكلة",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.1/GalaxyDownload-arm64-v8a.apk",
-                                   "sha256":  "7a50b111211303e1214a06a40828f2b96c9e5e45097b7b288186ca9535bc29d1"
+                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.3.0/GalaxyDownload-arm64-v8a.apk",
+                                   "sha256":  "800937c150fc163aa2abb1a7d19988df6a74d3b42c09f063df055521d51d74ef"
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.1/GalaxyDownload-armeabi-v7a.apk",
-                                     "sha256":  "edcdda0ff7ecc472c552a40d83a628e4ab4156206cc4cfab0457ff23dcd017aa"
+                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.3.0/GalaxyDownload-armeabi-v7a.apk",
+                                     "sha256":  "66e72a9d5774256a0c71ad47e960584506b9f65968b9cb5ba7168e23e47929d8"
                                  },
                  "x86_64":  {
-                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.1/GalaxyDownload-x86_64.apk",
-                                "sha256":  "2f1792b489e789f90c3914226f464ca8dbf8b2e6f1eb9401dce8a9d639bf084f"
+                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.3.0/GalaxyDownload-x86_64.apk",
+                                "sha256":  "73ea9687dc5a4f800e0950ce9bdb802d9cbc9ed0709439acf6b467d16273a687"
                             }
              }
 }
