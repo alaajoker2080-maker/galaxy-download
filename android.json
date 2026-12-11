@@ -1,19 +1,19 @@
 {
     "versionCode":  5,
-    "versionName":  "1.3.0",
-    "notes":  "شكل جديد، إشعار من يتوفر تحديث، نافذة الدقة أسرع، أزرار المتجر والتواصل، وزر تقرير المشكلة",
+    "versionName":  "1.2.2",
+    "notes":  "تحسينات صغيرة",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.3.0/GalaxyDownload-arm64-v8a.apk",
-                                   "sha256":  "800937c150fc163aa2abb1a7d19988df6a74d3b42c09f063df055521d51d74ef"
+                                   "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.2/GalaxyDownload-arm64-v8a.apk",
+                                   "sha256":  "4129cc88dc35671aced780a4c58211dc825fd1b2fe38b9f274caea1a5d91c862"
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.3.0/GalaxyDownload-armeabi-v7a.apk",
-                                     "sha256":  "66e72a9d5774256a0c71ad47e960584506b9f65968b9cb5ba7168e23e47929d8"
+                                     "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.2/GalaxyDownload-armeabi-v7a.apk",
+                                     "sha256":  "fe5beeb9c23707743ea65f19435c9acbff8ebb0578583d1ce2d403f8aa21a064"
                                  },
                  "x86_64":  {
-                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.3.0/GalaxyDownload-x86_64.apk",
-                                "sha256":  "73ea9687dc5a4f800e0950ce9bdb802d9cbc9ed0709439acf6b467d16273a687"
+                                "url":  "https://raw.githubusercontent.com/alaajoker2080-maker/galaxy-download/main/releases/android-v1.2.2/GalaxyDownload-x86_64.apk",
+                                "sha256":  "bff96c1fec9cdd16244ce9226c135a948618682c7a66546387b9c768b58fafdd"
                             }
              }
 }
